@@ -1,1 +1,27 @@
-# Test1
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk Voice Demo</title>
+  <style>
+    body { font-family: sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+    /* Optional: move the call button to the bottom left */
+    .webrtc_widget_outer_wrapper { right: auto !important; left: 16px !important; }
+  </style>
+</head>
+<body>
+  <h1>Call our virtual agent</h1>
+  <ol>
+    <li>Click the green call button at the bottom left.</li>
+    <li>Allow the microphone when the browser asks.</li>
+    <li>Wait for the greeting, then speak.</li>
+  </ol>
+
+  <!-- <script src="https://github.com/Cognigy/click-to-call-widget/releases/latest/download/webRTCWidget.js"></script>
+<script>
+	addEventListener("load", (event) => {if (window.initWebRTCWidget) {window.initWebRTCWidget("https://cognigy-endpoint-na1.nicecxone.com/abea7b967907d257673de2037fa8336c89c13a3b42a0d3e97ea78924acfd0651")}});
+</script>-->
+</body>
+</html>
+<img width="468" height="304" alt="image" src="https://github.com/user-attachments/assets/6c42674a-f6d0-4bcf-9c73-84aeb168c55f" />
